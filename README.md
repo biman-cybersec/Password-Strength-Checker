@@ -8,7 +8,7 @@ A cyber security learning project by **BIMAN SHIL**. It rates a password out of 
 
 > **Experiment only.** This tool is for learning. It does not guarantee the security of any password. Please do not enter your real passwords.
 
-**Live demo:** [password-strength-checker-biman.netlify.app](https://password-strength-checker-biman.netlify.app/)
+**Live demo:** [psc-password-strength-checker.netlify.app](https://psc-password-strength-checker.netlify.app)
 
 ## Screenshots
 
